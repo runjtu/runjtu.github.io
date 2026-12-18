@@ -39,6 +39,7 @@ I am **Runheng Zuo (左润衡)**, a first-year Ph.D. student at Tsinghua Univers
 ## News
 
 <div class="news-timeline">
+  <div class="news-item"><span class="news-date">Dec 2026</span><span>Our paper <em>FactorKV</em> was accepted to <strong>ICLR 2027</strong>. This KV cache selector uses marginal coverage to eliminate answer omissions in LVLMs under tight budgets and integrates without retraining.</span></div>
   <div class="news-item"><span class="news-date">Mar 2026</span><span>Honored to be named a Shanghai Outstanding Graduate.</span></div>
   <div class="news-item"><span class="news-date">Jan 2026</span><span>🎉 Our lightweight visual place recognition paper <a href="https://dblp.org/rec/conf/icra/YangZYDWLY26"><em>TinyVPR</em></a> was accepted by <strong>ICRA 2026</strong>!</span></div>
   <div class="news-item"><span class="news-date">Nov 2025</span><span>Our papers <a href="https://dblp.org/rec/conf/itsc/ZuoLWSLW25"><em>OSMPose</em></a> and <a href="https://dblp.org/rec/conf/itsc/SunLWWZZ25"><em>ReUGS</em></a> appeared at <strong>ITSC 2025</strong>. OSMPose uses OpenStreetMap to assist LiDAR-based global localization; ReUGS applies geometry-constrained Gaussian Splatting to reconstruct unstructured scenes.</span></div>
@@ -52,6 +53,8 @@ General place recognition, vision-language models and image restoration, efficie
 
 <div class="pub-section" markdown="1">
 ### Conference Papers
+
+**FactorKV: A Marginal Coverage Selector for Low-Budget KV Cache Compression in LVLMs.** Z. Yang, **R. Zuo**, X. Yang, R. Dou, Z. Wang, L. Liu, S. Yu. *2027 International Conference on Learning Representations (ICLR).* accepted.
 
 **OSMPose: Leveraging OpenStreetMap for LiDAR based Global Pose Estimation in Urban Autonomous Driving Scenarios.** **R. Zuo**, Z. Li, Y. Wang, S. Sun, R. Li, M. Wu. *2025 IEEE 28th International Conference on Intelligent Transportation Systems (ITSC).* [Paper](https://doi.org/10.1109/ITSC60802.2025.11423036)
 
@@ -167,10 +170,12 @@ Worked on a map-building pipeline for unmanned mining trucks, including sensor c
 
 ## Academic Service
 
-**Conference reviewer**
+**Reviewer**
 
-- IEEE International Conference on Robotics and Automation (ICRA)
-- AAAI Conference on Artificial Intelligence (AAAI)
+- ICRA
+- AAAI
+- RA-L
+- T-ITS
 
 **Volunteer**
 
